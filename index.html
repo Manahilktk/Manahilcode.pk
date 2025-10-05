@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Manahil KTK Portfolio — Web Developer</title>
+  <head>
+    <title>Manahil | Front-End Developer & Designer</title>
+    <meta charset="UTF-8">
+    <meta name="description" content="Manahil is a creative front-end web developer who builds elegant, responsive websites for small businesses and personal brands.">
+    <meta name="keywords" content="Manahil, web developer, website designer, front-end developer, portfolio, freelance developer, Pakistan, Munza Bakery, skillistt">
+    <meta name="author" content="Manahil KTK">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="canonical" href="https://yourdomain.com">
+  </head>
+  
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Animate.css -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+  <!-- Add audio in your HTML -->
+<audio id="correctSound" src="https://www.soundjay.com/buttons/sounds/button-3.mp3"></audio>
+<audio id="wrongSound" src="https://www.soundjay.com/buttons/sounds/button-10.mp3"></audio>
+
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-b from-gray-50 to-indigo-50 text-gray-900 font-sans leading-relaxed">
+
+<header class="max-w-6xl mx-auto p-6 sticky top-0 bg-white/70 shadow z-50 rounded-b-2xl">
+  <nav class="flex items-center justify-between">
+    <div class="flex items-center gap-4">
+      <div class="w-12 h-12 bg-gradient-to-tr from-indigo-500 to-pink-500 rounded-full flex items-center justify-center text-white font-bold animate__animated animate__bounce">M</div>
+      <h1 class="text-xl font-bold">Manahil KTK — Web Developer</h1>
+    </div>
+    <div class="hidden md:flex items-center gap-6">
+      <a href="#about" class="hover:text-pink-500 transition duration-300">About Me</a>
+      <a href="#works" class="hover:text-pink-500 transition duration-300">Portfolio</a>
+      <a href="#services" class="hover:text-pink-500 transition duration-300">Services</a>
+      <a href="#contact" class="px-4 py-2 btn-gradient rounded">Contact</a>
+    </div>
+    <button id="mobileBtn" class="md:hidden px-3 py-2 border rounded">Menu</button>
+  </nav>
+</header>
+
+<main class="max-w-6xl mx-auto p-6 relative">
+  <!-- Hero Section -->
+  <section id="about" class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center py-12">
+    <div class="animate__animated animate__fadeInLeft">
+      <h2 class="text-5xl font-bold leading-tight">Hello! I'm Manahil</h2>
+      <p class="mt-4 text-gray-700 text-lg">I craft websites that captivate instantly. Trendy, interactive designs that make users stay and explore!</p>
+      <div class="mt-6 flex gap-3">
+        <a href="#contact" class="px-6 py-3 btn-gradient rounded shadow-lg">Let's Talk</a>
+        <a href="#works" class="px-6 py-3 border rounded hover:bg-gray-100 transition">See My Work</a>
+      </div>
+    </div>
+    <div class="animate__animated animate__fadeInRight">
+      <div class="bg-white rounded-2xl p-6 flex flex-col items-center shadow-lg hover:shadow-xl transition-shadow duration-500">
+        <div class="w-40 h-40 rounded-full bg-gradient-to-tr from-indigo-300 to-pink-200 flex items-center justify-center text-4xl font-bold animate__animated animate__pulse">🙂</div>
+        <h3 class="mt-4 text-2xl font-semibold">Manahil KTK</h3>
+        <p class="text-gray-600 mt-1 text-center">Computer Science Student | Web Developer</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="py-12">
+    <h3 class="text-4xl font-bold mb-6 text-center animate__animated animate__fadeInUp">How I Can Help You</h3>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="bg-white p-6 rounded-lg shadow-sm hover:shadow-xl transition-shadow duration-500">
+        <h4 class="font-semibold text-2xl mb-2">Website Development</h4>
+        <p class="text-gray-600">Captivating websites that leave visitors wanting more.</p>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow-sm hover:shadow-xl transition-shadow duration-500">
+        <h4 class="font-semibold text-2xl mb-2">Redesign & Updates</h4>
+        <p class="text-gray-600">Modern, trend-setting updates to keep your website fresh.</p>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow-sm hover:shadow-xl transition-shadow duration-500">
+        <h4 class="font-semibold text-2xl mb-2">Responsive & Mobile-First</h4>
+        <p class="text-gray-600">Seamless experience across phones, tablets, laptops, and widescreens.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section id="works" class="py-12">
+    <h3 class="text-4xl font-bold mb-4 text-center animate__animated animate__fadeInUp">Portfolio & Projects</h3>
+    <p class="text-gray-600 text-center mb-6">Explore my creations — websites that engage, impress, and inspire visitors!</p>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-6">
+
+      <!-- Project 1: Munza Cafe -->
+      <div class="bg-white p-6 rounded-lg shadow-sm hover:shadow-xl transition-shadow duration-500 transform hover:-translate-y-2 hover:scale-105">
+        <div class="h-48 bg-gray-100 rounded-md flex items-center justify-center overflow-hidden">
+          <img src="cafe.jpg" alt="Munza Cafe" class="h-full w-full object-cover rounded-md">
+        </div>
+        <h4 class="mt-4 font-semibold text-lg">Munza Cafe</h4>
+        <p class="text-gray-600 mt-1">A cozy cafe website with an interactive menu and modern design to attract visitors.</p>
+        <div class="mt-2 flex gap-2">
+          <a class="underline text-sm" href="https://manahilktk.github.io/munzacafe/" target="_blank">Live Demo</a>
+          <a class="underline text-sm" href="https://github.com/manahilktk/munzacafe" target="_blank">View Code</a>
+        </div>
+      </div>
+
+      <!-- Project 2: Imported Store -->
+      <div class="bg-white p-6 rounded-lg shadow-sm hover:shadow-xl transition-shadow duration-500 transform hover:-translate-y-2 hover:scale-105">
+        <div class="h-48 bg-gray-100 rounded-md flex items-center justify-center overflow-hidden">
+          <img src="ukimprted.jpg" alt="Imported Store" class="h-full w-full object-cover rounded-md">
+        </div>
+        <h4 class="mt-4 font-semibold text-lg">UK Imported Store</h4>
+        <p class="text-gray-600 mt-1">A stylish e-commerce site for imported products, fully responsive and user-friendly.</p>
+        <div class="mt-2 flex gap-2">
+          <a class="underline text-sm" href="#" target="_blank">Live Demo</a>
+          <a class="underline text-sm" href="#" target="_blank">View Code</a>
+        </div>
+      </div>
+
+      <!-- Project 3: Skillist / Freelancing -->
+      <div class="bg-white p-6 rounded-lg shadow-sm hover:shadow-xl transition-shadow duration-500 transform hover:-translate-y-2 hover:scale-105">
+        <div class="h-48 bg-gray-100 rounded-md flex items-center justify-center overflow-hidden">
+          <img src="skillist copy.jpg" alt="Skillist Platform" class="h-full w-full object-cover rounded-md">
+        </div>
+        <h4 class="mt-4 font-semibold text-lg">Skillist Platform</h4>
+        <p class="text-gray-600 mt-1">A platform offering freelancing and opportunity listings for students and professionals.</p>
+        <div class="mt-2 flex gap-2">
+          <a class="underline text-sm" href="https://manahilktk.github.io/skillisttt/" target="_blank">Live Demo</a>
+          <a class="underline text-sm" href="https://manahilktk.github.io/skillisttt/" target="_blank">View Code</a>
+        </div>
+      </div>
+
+      <!-- Project 4: food focus / website -->
+      <div class="bg-white p-6 rounded-lg shadow-sm hover:shadow-xl transition-shadow duration-500 transform hover:-translate-y-2 hover:scale-105">
+        <div class="h-48 bg-gray-100 rounded-md flex items-center justify-center overflow-hidden">
+          <img src="pizza king.jpg" alt="pizza king" class="h-full w-full object-cover rounded-md">
+        </div>
+        <h4 class="mt-4 font-semibold text-lg">food focus website</h4>
+        <p class="text-gray-600 mt-1">Delicious bites, fresh delights, all in one place. Explore your cravings!</p>
+        <div class="mt-2 flex gap-2">
+          <a class="underline text-sm" href="" target="_blank">Live Demo</a>
+          <a class="underline text-sm" href="" target="_blank">View Code</a>
+        </div>
+      </div>
+
+      
+      <!-- Project 5: login page / -->
+      <div class="bg-white p-6 rounded-lg shadow-sm hover:shadow-xl transition-shadow duration-500 transform hover:-translate-y-2 hover:scale-105">
+        <div class="h-48 bg-gray-100 rounded-md flex items-center justify-center overflow-hidden">
+          <img src="log in.jpg" alt="login" class="h-full w-full object-cover rounded-md">
+        </div>
+        <h4 class="mt-4 font-semibold text-lg">login page</h4>
+        <p class="text-gray-600 mt-1">Sign in to unlock your flavor adventure!</p>
+        <div class="mt-2 flex gap-2">
+          <a class="underline text-sm" href="https://manahilktk.github.io/kogin/" target="_blank">Live Demo</a>
+          <a class="underline text-sm" href="https://manahilktk.github.io/kogin/" target="_blank">View Code</a>
+        </div>
+      </div>
+
+      
+       <!-- Project 6:  chekout page / -->
+       <div class="bg-white p-6 rounded-lg shadow-sm hover:shadow-xl transition-shadow duration-500 transform hover:-translate-y-2 hover:scale-105">
+        <div class="h-48 bg-gray-100 rounded-md flex items-center justify-center overflow-hidden">
+          <img src="chekout.png" alt="login" class="h-full w-full object-cover rounded-md">
+        </div>
+        <h4 class="mt-4 font-semibold text-lg">Checkout page</h4>
+        <p class="text-gray-600 mt-1">The checkout page allows customers to review their order, enter shipping details, and complete payment securely.</p>
+        <div class="mt-2 flex gap-2">
+          <a class="underline text-sm" href="https://manahilktk.github.io/checkout/" target="_blank">Live Demo</a>
+          <a class="underline text-sm" href="https://manahilktk.github.io/checkout/" target="_blank">View Code</a>
+        </div>
+      </div>
+
+      
+
+    </div>
+  </section>
+  <div class="fun-quiz" id="funQuiz">
+    <p>🎯 Fun Question: Guess my favorite programming language?</p>
+    <button class="quiz-btn" data-answer="wrong">Python</button>
+    <button class="quiz-btn" data-answer="correct">JavaScript</button>
+    <button class="quiz-btn" data-answer="wrong">HTML</button>
+  </div>
+  
+  <div id="quizPopup" class="quiz-popup">
+    <p id="quizMessage"></p>
+    <button id="closePopup">Close</button>
+  </div>
+  
+
+<!-- Extra Content Section -->
+<section id="extra-content" class="py-12 mt-10 animate__animated animate__fadeInUp">
+    <div class="max-w-5xl mx-auto bg-gradient-to-r from-indigo-100 to-pink-100 p-8 rounded-2xl shadow-lg text-center">
+      <h3 class="text-3xl font-bold mb-4">Budget-Friendly Websites for Your Startups 🚀</h3>
+      <p class="text-gray-700 text-lg mb-4">
+        I design websites that are perfect for starting your business without breaking your budget! 
+        As a startup-friendly developer, I provide an opportunity for you to check your website before finalizing. 
+      </p>
+      <p class="text-gray-700 text-lg mb-6">
+        Want changes? No problem — I will make adjustments according to your requirements so it’s exactly how you want it.
+      </p>
+      <a href="#contact" class="inline-block px-6 py-3 btn-gradient rounded shadow-lg transition transform hover:scale-105">
+        Contact Me & Start Your Website
+      </a>
+    </div>
+  </section>
+  <div class="like-section">
+    <p class="like-message">Love my work? Smash that 👍 & let’s celebrate! 🎉💖✨</p>
+    <button id="likeBtn">💥 Like 🎈</button>
+  </div>
+  
+  <div class="visitor-counter">
+    <p>👀 Total Visitors on my website: <span id="visitCount">0</span> 🌟</p>
+  </div>
+  
+  <!-- Contact Section -->
+  <section id="contact" class="py-12 bg-gradient-to-r from-indigo-100 to-pink-100 rounded-xl">
+    <h3 class="text-4xl font-bold mb-4 text-center animate__animated animate__fadeInUp">Let's Build Something Incredible!</h3>
+    <p class="text-gray-700 text-center mb-6">Reach out now and let's create a website that captivates, engages, and impresses visitors worldwide.</p>
+    <div class="max-w-3xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6">
+      <div class="flex flex-col gap-2">
+        <p><strong>Email:</strong> <a href=""mailto:manahilirshad221@gamil.com" class="underline">manahilirshad221@gamil.com</a></p>
+        <p><strong>Phone/WhatsApp:</strong> +92 3495314939</p>
+        <p>Or send a message below:</p>
+      </div>
+      <form class="space-y-3" onsubmit="event.preventDefault(); sendMessage();">
+        <input required class="w-full p-3 border rounded" placeholder="Your Name" id="name" />
+        <input required class="w-full p-3 border rounded" placeholder="Email or Phone" id="contactinfo" />
+        <textarea required class="w-full p-3 border rounded" placeholder="Your Message" rows="4" id="message"></textarea>
+        <div class="flex gap-3">
+          <button class="px-6 py-3 btn-gradient rounded shadow-lg">Send Message</button>
+          <button type="button" onclick="location.href='#works'" class="px-6 py-3 border rounded hover:bg-gray-200 transition">View Portfolio</button>
+        </div>
+      </form>
+    </div>
+  </section>
+  
+  
+  <footer>
+    <div class="footer-container">
+      <p>Contact me:</p>
+      <div class="footer-links">
+        <a href="mailto:manahilirshad221@gamil.com">Email Me</a>
+        <a href="https://www.linkedin.com/in/munza-ktk-18b023272/" target="_blank">
+          <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn" class="social-icon">
+        </a>
+        <a href="https://www.instagram.com/man.ahil31/" target="_blank">
+          <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram" class="social-icon">
+        </a>
+      </div>
+      <p class="footer-note">© 2025 Manahil KTK | Crafted with ❤️ & Code</p>
+    </div>
+  </footer>
+  
+  
+  
+</main>
+  
+  <!-- Chatbot -->
+  <div id="chatbot">
+    <button id="chatToggle">Chat</button>
+    <div id="chatBox">
+      <div class="header">Ask Me Anything</div>
+      <div id="chatMessages"></div>
+      <div class="inputArea">
+        <input id="chatInput" type="text" placeholder="Type a message..." />
+        <button id="sendBtn">Send</button>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
+
+
